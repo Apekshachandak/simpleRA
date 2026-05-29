@@ -1,0 +1,18 @@
+
+> Loaded Table. Column Count: 3 Row Count: 5
+BLOCK ACCESSES: 1
+
+> 
+> BLOCK ACCESSES: 6
+
+> 
+> ID, Dept, Score
+1, 1, 90
+2, 2, 80
+3, 2, 50
+5, 3, 10
+4, 1, 40
+
+
+Row Count: 5
+BLOCK ACCESSES: 1

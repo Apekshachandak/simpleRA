@@ -1,0 +1,24 @@
+
+> Loaded Table. Column Count: 5 Row Count: 6
+BLOCK ACCESSES: 1
+
+> BLOCK ACCESSES: 3
+
+> Dept, MAXSalary
+1, 80000
+3, 60000
+4, 25000
+
+
+Row Count: 3
+BLOCK ACCESSES: 1
+
+> Years, SUMExpenses
+5, 182000
+1, 5000
+2, 8000
+3, 7000
+
+
+Row Count: 4
+BLOCK ACCESSES: 1

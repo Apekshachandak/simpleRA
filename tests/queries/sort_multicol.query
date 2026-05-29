@@ -1,0 +1,5 @@
+LOAD sort_test
+
+SORT sort_test BY Dept,Score IN ASC,DESC
+
+PRINT sort_test

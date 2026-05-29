@@ -1,0 +1,5 @@
+LOAD sort_test
+
+SORT sort_test BY ID IN ASC BOTTOM 2
+
+PRINT sort_test

@@ -1,0 +1,3 @@
+LOAD employees
+R <- GROUP BY Dept FROM employees HAVING AVG(Salary) > 30000 RETURN COUNT(*)
+PRINT R

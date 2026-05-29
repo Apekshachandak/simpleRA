@@ -1,0 +1,4 @@
+LOAD employees
+R1,R2 <- GROUP BY Dept,Years FROM employees HAVING AVG(Salary) > AVG(Expenses) RETURN MAX(Salary),SUM(Expenses)
+PRINT R1
+PRINT R2

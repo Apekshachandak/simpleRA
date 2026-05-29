@@ -1,0 +1,12 @@
+BEGIN T1
+BEGIN T2
+T1 requests shared lock(student 0)
+Lock granted
+READ T1 student 0
+T2 requests exclusive lock(student 1)
+Lock granted
+WRITE T2 student 1
+COMMIT T1
+unlock(student 0) by T1
+COMMIT T2
+unlock(student 1) by T2

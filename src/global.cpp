@@ -1,0 +1,3 @@
+#include "global.h"
+// ...
+GraphCatalogue graphCatalogue; // CRITICAL: Linker needs this definition

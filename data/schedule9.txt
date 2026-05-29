@@ -1,0 +1,10 @@
+BEGIN T1
+BEGIN T2
+
+READ T1 student 1
+READ T2 student 1
+WRITE T1 student 1
+WRITE T2 student 1
+
+COMMIT T1
+COMMIT T2

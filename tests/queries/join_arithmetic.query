@@ -1,0 +1,4 @@
+LOAD employees
+LOAD salary
+Result <- JOIN employees, salary ON employees.Salary - salary.Salary == 30000
+PRINT Result

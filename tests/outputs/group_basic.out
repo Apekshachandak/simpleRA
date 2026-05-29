@@ -1,0 +1,14 @@
+
+> Loaded Table. Column Count: 5 Row Count: 6
+BLOCK ACCESSES: 1
+
+> BLOCK ACCESSES: 2
+
+> Dept, COUNT
+1, 2
+2, 2
+3, 1
+
+
+Row Count: 3
+BLOCK ACCESSES: 1

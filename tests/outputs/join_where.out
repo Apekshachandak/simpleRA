@@ -1,0 +1,15 @@
+
+> Loaded Table. Column Count: 5 Row Count: 6
+BLOCK ACCESSES: 1
+
+> Loaded Table. Column Count: 2 Row Count: 4
+BLOCK ACCESSES: 1
+
+> BLOCK ACCESSES: 21
+
+> EmpID, Salary
+1, 50000
+
+
+Row Count: 1
+BLOCK ACCESSES: 1

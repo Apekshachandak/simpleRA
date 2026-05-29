@@ -1,0 +1,15 @@
+
+> Loaded Table. Column Count: 5 Row Count: 6
+BLOCK ACCESSES: 1
+
+> Loaded Table. Column Count: 2 Row Count: 4
+BLOCK ACCESSES: 1
+
+> BLOCK ACCESSES: 15
+
+> EmpID, Dept, Salary, Expenses, Years, EID, Salary
+1, 1, 80000, 20000, 5, 1, 50000
+
+
+Row Count: 1
+BLOCK ACCESSES: 1

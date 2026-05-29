@@ -1,0 +1,4 @@
+LOAD employees
+LOAD salary
+Result <- JOIN employees, salary ON employees.EmpID == salary.EID
+PRINT Result

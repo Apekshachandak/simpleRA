@@ -1,0 +1,4 @@
+LOAD employees
+LOAD salary
+Result <- JOIN employees, salary ON employees.EmpID == salary.EID WHERE employees.Dept == 1 PROJECT employees.EmpID, salary.Salary
+PRINT Result

@@ -1,0 +1,20 @@
+BEGIN T1
+BEGIN T2
+T1 requests exclusive lock(student 0)
+Lock granted
+WRITE T1 student 0
+T2 requests exclusive lock(student 0)
+T2 dies (younger than T1, wait-die aborts the request)
+ABORT T2
+ROLLBACK T2
+COMMIT T1
+unlock(student 0) by T1
+RESTART T2
+T2 requests exclusive lock(student 0)
+Lock granted
+WRITE T2 student 0
+T2 requests shared lock(student 0)
+Lock granted
+READ T2 student 0
+COMMIT T2
+unlock(student 0) by T2

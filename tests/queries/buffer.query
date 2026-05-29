@@ -1,0 +1,7 @@
+SETBUFFER 2
+
+LOAD sort_test
+
+SORT sort_test BY ID IN ASC
+
+PRINT sort_test
